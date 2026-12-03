@@ -71,12 +71,12 @@ An evaluation of Myntra's four flagship campaigns (`$760,000` combined budget) r
 ├── data/
 │   └── Myntra_Social_Media_Analytics.xlsx   # Raw data, Pivot Tables & Analysis
 ├── visuals/
-│   └── dashboard_preview.png                # Summary charts & KPI visuals
+│   └── Screenshots.png                # Summary charts & KPI visuals
 └── README.md                                # Project documentation & insights
 ```
 
 ---
 
 ## 📬 Connect With Me
-* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com)
+* **LinkedIn:** [Your LinkedIn Profile](www.linkedin.com/in/arayan-hasan-4a9170286)
 * **Portfolio / GitHub:** [Your GitHub Profile](https://github.com)
