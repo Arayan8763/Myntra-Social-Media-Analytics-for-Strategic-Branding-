@@ -77,6 +77,3 @@ An evaluation of Myntra's four flagship campaigns (`$760,000` combined budget) r
 
 ---
 
-## 📬 Connect With Me
-* **LinkedIn:** [Your LinkedIn Profile](www.linkedin.com/in/arayan-hasan-4a9170286)
-* **Portfolio / GitHub:** [Your GitHub Profile](https://github.com)
